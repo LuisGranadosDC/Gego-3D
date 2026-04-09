@@ -1,6 +1,6 @@
 // Moving Gego vertices in 3D  As of 260320 1420
 // Add sketch container to help put Return button below main window on website.
-// Synced with tablet?
+// Synced with tablet? Now 0409 1757
 let vert = {};
 let nextID; // used to create key for vert pseudo-dictionary
 let neighbors = new Set();  // not sure it should be here ... 
